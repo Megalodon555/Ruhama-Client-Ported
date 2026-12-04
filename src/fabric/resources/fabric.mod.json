@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ruhama",
+  "version": "${version}",
+  "name": "Ruhama",
+  "description": "Fabric port of the Ruhama client for Minecraft 1.21.11.",
+  "authors": ["keplerqq"],
+  "contributors": ["Original Ruhama client authors"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["bleach.a32k.fabric.RuhamaClient"]
+  },
+  "mixins": ["ruhama.client.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.6",
+    "fabric-api": ">=0.141.4",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}

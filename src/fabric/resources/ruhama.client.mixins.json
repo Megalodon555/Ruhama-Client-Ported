@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "bleach.a32k.fabric.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["AssistedMiningMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
